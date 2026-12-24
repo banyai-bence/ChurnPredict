@@ -1,0 +1,12 @@
+h1{
+    text-align: center;
+}
+button{
+    background: none;
+    border: none;
+    color: black;
+    font-size: 25px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+}

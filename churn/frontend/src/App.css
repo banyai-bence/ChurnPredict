@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f1f6f1;
+  font-family: Arial, sans-serif;
+  color: #254432;
+}
+
+#root {
+  width: 350px;
+  margin: 120px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #dce8dd;
+}
+
+/* Cím */
+h1 {
+  font-size: 25px;
+  margin-bottom: 25px;
+}
+
+/* Váltófülek */
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 10px;
+  background: #eaf2eb;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background: #285d3d;
+  color: white;
+}
+
+/* Inputok */
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 7px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 11px;
+  box-sizing: border-box;
+  border: 1px solid #d5e2d7;
+  border-radius: 5px;
+}
+
+/* Fő gomb */
+.submit-button {
+  width: 100%;
+  padding: 12px;
+  background: #285d3d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Alsó szöveg */
+.footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.footer button {
+  background: none;
+  border: none;
+  color: #285d3d;
+  cursor: pointer;
+}
+
+/* Hibaüzenet */
+.message {
+  margin-bottom: 18px;
+  padding: 10px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.message.error {
+  background: #fdecea;
+  border: 1px solid #f5c2bd;
+  color: #9b2c22;
+}
+
+/* Gomb letiltva (küldés közben) */
+.submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Home oldal */
+.home h1 {
+  word-break: break-word;
+}
+

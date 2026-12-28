@@ -1,0 +1,28 @@
+.kovetkezoBTN {
+    border: none;
+    border-radius: 12px;
+    color: black;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 12px 30px;
+    transition: 0.3s;
+    display: block;
+    float: right;
+    margin-top: 25%;
+}
+
+.kovetkezoBTN span {
+    display: inline-block;
+    margin-left: 8px;
+    transition: 0.3s;
+}
+
+.kovetkezoBTN:hover span{
+    transform: translate(10px);
+}
+
+.kovetkezoBTN:hover{
+    background-color: rgba(0, 0, 0, 0.33);
+    font-size: 18px;
+}

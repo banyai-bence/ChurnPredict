@@ -1,12 +1,30 @@
 h1{
     text-align: center;
 }
-button{
-    background: none;
+.tovabbBTN {
     border: none;
+    border-radius: 12px;
     color: black;
-    font-size: 25px;
+    font-size: 22px;
+    font-weight: 600;
     cursor: pointer;
+    padding: 12px 30px;
+    transition: 0.3s;
     display: block;
-    margin: 0 auto;
+    margin: 20px auto;
+}
+
+.tovabbBTN span {
+    display: inline-block;
+    margin-left: 8px;
+    transition: 0.3s;
+}
+
+.tovabbBTN:hover span{
+    transform: translate(10px);
+}
+
+.tovabbBTN:hover{
+    background-color: rgba(0, 0, 0, 0.33);
+    font-size: 23px;
 }

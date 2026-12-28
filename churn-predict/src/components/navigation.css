@@ -3,7 +3,6 @@ header {
     background-color: white;
     padding: 10px 30px;
 }
-
 ul {
     list-style: none;
     display: flex;
@@ -12,22 +11,29 @@ ul {
     margin: 0;
     padding: 10px 0;
 }
-
 li { 
     border-radius: 6px;
 }
-
 li a {
     display: block;
     padding: 12px 20px;
     color: #555;
     text-decoration: none;
+    transition: 0.3s;
 }
-
 li:hover {
     background-color: #e8f3e9;
 }
-
 li:has(a.active) {
     background-color: #d5ead8;
+    font-size: larger;
+}
+
+
+/*regisztracios gomb*/
+li:last-child a{
+    color: rgb(0, 194, 0);
+}
+li:has(a.active):last-child {
+    background-color: #2a4b2f;
 }

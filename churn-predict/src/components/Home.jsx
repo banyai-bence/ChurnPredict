@@ -9,7 +9,7 @@ export default function Home(){
     return(
         <section>
             <h1>Üdvözöljük (majd nev) !</h1>
-            <button onClick={handleNavigate}>tovább</button>
+            <button className="tovabbBTN" onClick={handleNavigate}>Új projekt indítása<span>→</span></button>
         </section>
     )
 }

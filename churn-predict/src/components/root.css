@@ -1,0 +1,16 @@
+.logo{
+    opacity: 0.25; 
+    float: left; 
+    padding: 15px 25px; 
+    letter-spacing: -1px;
+    background: none;
+    border: none;
+    color: black;
+    font-size: 20px;
+    cursor: pointer;
+    display: block;
+    transition: 0.3s;
+}
+.logo:hover{
+    font-size: 22px;
+}
